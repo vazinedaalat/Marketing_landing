@@ -1,0 +1,9 @@
+services:
+  rivet-web:
+    build: .
+    image: rivet-marketing:latest
+    container_name: rivet-marketing
+    ports:
+      # Host port 3847 → container nginx :80 (non-default)
+      - "3847:80"
+    restart: unless-stopped
