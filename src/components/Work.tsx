@@ -8,12 +8,12 @@ export default function Work() {
         <AnimatedContent distance={32} duration={0.75}>
           <p className="eyebrow mb-3">نمونه‌ها</p>
           <h2 id="work-heading" className="font-display text-[clamp(2rem,4.5vw,3.4rem)] font-bold leading-[1.35] text-ink">
-            چند تا کسب‌وکار واقعی که کنارشان بودیم
+            چند کسب‌وکار واقعی که کنارشان بوده‌ایم
           </h2>
         </AnimatedContent>
         <AnimatedContent distance={24} duration={0.7} delay={0.08}>
           <p className="max-w-sm text-base leading-[1.95] text-muted md:text-left">
-            از کافه و کلینیک تا کارخانه و استارتاپ — در هر کدام تیم حضوری و دیجیتال را طوری چیدیم که فروش جلو برود.
+            از کافه و کلینیک تا کارخانه و استارتاپ؛ در هر کدام تیم حضوری و دیجیتال را طوری چیدیم که فروش جلو برود.
           </p>
         </AnimatedContent>
       </div>

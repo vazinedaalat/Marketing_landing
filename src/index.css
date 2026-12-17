@@ -61,14 +61,6 @@
     text-wrap: balance;
   }
 
-  .hero-grid {
-    background-image:
-      linear-gradient(to left, color-mix(in srgb, var(--color-mist) 10%, transparent) 1px, transparent 1px),
-      linear-gradient(to bottom, color-mix(in srgb, var(--color-mist) 10%, transparent) 1px, transparent 1px);
-    background-size: 56px 56px;
-    mask-image: radial-gradient(ellipse 70% 60% at 22% 35%, black 10%, transparent 68%);
-  }
-
   .slant-band {
     clip-path: polygon(0 0, 100% 8%, 100% 100%, 0 92%);
   }

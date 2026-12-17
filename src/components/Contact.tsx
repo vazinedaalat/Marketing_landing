@@ -40,10 +40,10 @@ export default function Contact() {
             id="contact-heading"
             className="max-w-[16ch] font-display text-[clamp(2.2rem,5vw,3.6rem)] font-bold leading-[1.35]"
           >
-            بگویید کسب‌وکارتان چیست؛ ما می‌گوییم تیمش چطور باید باشد.
+            بگویید کسب‌وکارتان چیست تا بگوییم تیمش چطور باید باشد.
           </h2>
           <p className="mt-6 max-w-md text-base leading-[1.95] text-paper/75 md:text-lg">
-            یک پیام کوتاه کافی است. لازم نیست فایل طولانی بفرستید. بعدش با هم می‌نشینیم و می‌بینیم به تیم حضوری نیاز دارید، دیجیتال، یا هر دو.
+            یک پیام کوتاه کافی است؛ لازم نیست فایل طولانی بفرستید. بعد با هم می‌نشینیم و می‌بینیم به تیم حضوری نیاز دارید، تیم دیجیتال، یا هر دو.
           </p>
           <div className="mt-10 space-y-2 text-sm text-paper/65">
             <p>

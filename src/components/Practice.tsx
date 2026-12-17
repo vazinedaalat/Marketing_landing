@@ -7,16 +7,16 @@ export default function Practice() {
     <section id="practice" className="section-pad relative bg-paper py-24 md:py-32" aria-labelledby="practice-heading">
       <div className="mb-14 grid gap-8 md:mb-20 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.2fr)] md:items-end md:gap-16">
         <AnimatedContent distance={40} duration={0.8} blur={6}>
-          <p className="eyebrow mb-3">چی کار می‌کنیم</p>
+          <p className="eyebrow mb-3">خدمات ما</p>
           <h2 id="practice-heading" className="font-display text-[clamp(2rem,4.5vw,3.6rem)] font-bold leading-[1.35] text-ink">
-            تیم مارکتینگ می‌سازیم؛ نه فقط کمپین
+            تیم مارکتینگ می‌سازیم؛ نه فقط یک کمپین کوتاه
             <span className="text-signal">.</span>
           </h2>
         </AnimatedContent>
 
         <AnimatedContent distance={30} duration={0.8} delay={0.1} blur={4}>
           <p className="max-w-xl text-lg leading-[1.95] text-muted md:justify-self-start">
-            کار ما این است که برای کسب‌وکار شما آدم‌های درست را کنار هم بگذاریم: کسانی که در محل کار می‌کنند و کسانی که در فضای دیجیتال. بعد این دو را طوری هماهنگ می‌کنیم که مشتری یک صدای واحد بشنود.
+            کار ما این است که برای کسب‌وکارتان افراد درست را کنار هم بگذاریم: کسانی که در محل کار می‌کنند و کسانی که در فضای دیجیتال فعال‌اند. بعد این دو گروه را طوری هماهنگ می‌کنیم که مشتری یک پیام واحد بشنود.
           </p>
         </AnimatedContent>
       </div>

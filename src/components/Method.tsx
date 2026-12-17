@@ -21,7 +21,7 @@ export default function Method() {
             id="method-heading"
             className="max-w-[20ch] font-display text-[clamp(2rem,4.5vw,3.4rem)] font-bold leading-[1.4]"
           >
-            ساده جلو می‌رویم؛ قاطی‌بازی نداریم.
+            ساده پیش می‌رویم؛ کار را پیچیده نمی‌کنیم.
           </h2>
         </AnimatedContent>
 
@@ -43,7 +43,7 @@ export default function Method() {
           <AnimatedContent distance={40} duration={0.8} delay={0.15} className="self-stretch">
             <div className="flex h-full flex-col justify-between gap-10 border border-paper/15 bg-ink/25 p-7 md:p-9">
               <p className="max-w-[26ch] font-display text-2xl font-semibold leading-[1.55] md:text-[1.75rem]">
-                معیار ما این است که تیم شما واقعاً کار کند؛ نه اینکه فقط اسلاید قشنگ باشد.
+                برای ما مهم است که تیم شما واقعاً کار کند؛ نه اینکه فقط اسلاید قشنگ داشته باشیم.
               </p>
               <dl className="grid gap-8">
                 {proof.map((item) => (

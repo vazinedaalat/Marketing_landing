@@ -1,5 +1,5 @@
 import RotatingText from './react-bits/RotatingText'
-import Noise from './react-bits/Noise'
+import FloatingLines from './react-bits/FloatingLines'
 import { motion } from 'motion/react'
 import { brand, rotatingCategories } from '../data'
 
@@ -10,28 +10,33 @@ export default function Hero() {
       className="relative isolate min-h-[100svh] overflow-hidden bg-ink text-paper"
       aria-labelledby="hero-heading"
     >
+      <div className="absolute inset-0 bg-ink" aria-hidden />
+      <div className="absolute inset-0 z-[1]" aria-hidden>
+        <FloatingLines
+          className="h-full w-full"
+          backgroundColor="#12141a"
+          linesGradient={['#e23a1a', '#f3f5f7', '#243b2e']}
+          enabledWaves={['top', 'middle', 'bottom']}
+          lineCount={18}
+          lineDistance={8}
+          animationSpeed={0.85}
+          amplitude={0.7}
+          lineWidth={0.7}
+          interactive
+          parallax
+          edgeFade={0.35}
+          mixBlendMode="screen"
+          style={{ opacity: 0.85 }}
+        />
+      </div>
       <div
-        className="absolute inset-0"
-        style={{
-          background: `
-            radial-gradient(ellipse 55% 50% at 18% 28%, color-mix(in srgb, var(--color-signal) 38%, transparent), transparent 70%),
-            radial-gradient(ellipse 45% 55% at 92% 88%, color-mix(in srgb, var(--color-moss) 65%, transparent), transparent 72%),
-            linear-gradient(242deg, #0e1016 0%, #151821 42%, #1a1514 100%)
-          `,
-        }}
-        aria-hidden
-      />
-      <div
-        className="absolute inset-y-0 left-0 w-[58%] max-md:w-full max-md:opacity-50"
+        className="absolute inset-0 z-[1]"
         style={{
           background:
-            'linear-gradient(255deg, transparent 0%, color-mix(in srgb, #2a1814 55%, transparent) 45%, color-mix(in srgb, var(--color-signal) 22%, #12141a) 100%)',
-          clipPath: 'polygon(0 0, 78% 0, 100% 100%, 0 100%)',
+            'linear-gradient(180deg, rgba(18,20,26,0.35) 0%, rgba(18,20,26,0.15) 45%, rgba(18,20,26,0.7) 100%)',
         }}
         aria-hidden
       />
-      <div className="absolute inset-0 hero-grid opacity-40 max-md:opacity-25" aria-hidden />
-      <Noise opacity={0.14} size={200} blendMode="overlay" className="z-[1]" />
 
       <p
         className="pointer-events-none absolute bottom-[-2%] left-[-4%] z-[1] select-none font-display text-[clamp(4.5rem,16vw,12rem)] font-extrabold leading-none text-paper/[0.045]"
@@ -47,7 +52,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1, duration: 0.5 }}
         >
-          تیم مارکتینگ · حضوری و دیجیتال
+          تیم مارکتینگ حضوری و دیجیتال
         </motion.p>
 
         <motion.h1
@@ -61,26 +66,29 @@ export default function Hero() {
         </motion.h1>
 
         <div className="mt-8 flex max-w-3xl flex-col gap-8 md:mt-10 md:flex-row md:items-end md:justify-between md:gap-12">
-          <motion.p
-            className="max-w-lg text-[1.05rem] leading-[1.95] text-mist/85 md:text-xl"
+          <motion.div
+            className="max-w-lg space-y-3 text-[1.05rem] leading-[1.95] text-mist/85 md:text-xl"
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35, duration: 0.55 }}
           >
-            {brand.tagline} فرقی نمی‌کند{' '}
-            <span className="inline-flex min-h-[1.35em] align-baseline">
-              <RotatingText
-                texts={rotatingCategories}
-                effect="flip"
-                splitBy="words"
-                rotationInterval={2400}
-                staggerDuration={0.04}
-                mainClassName="overflow-hidden text-signal"
-                splitLevelClassName="overflow-hidden pb-[0.08em]"
-              />
-            </span>{' '}
-            باشید؛ تیم فروش و دیده‌شدنتان را می‌سازیم.
-          </motion.p>
+            <p>{brand.tagline}</p>
+            <p>
+              برای{' '}
+              <span className="inline-flex min-h-[1.35em] align-baseline">
+                <RotatingText
+                  texts={rotatingCategories}
+                  effect="flip"
+                  splitBy="words"
+                  rotationInterval={2400}
+                  staggerDuration={0.04}
+                  mainClassName="overflow-hidden text-signal"
+                  splitLevelClassName="overflow-hidden pb-[0.08em]"
+                />
+              </span>{' '}
+              و هر کسب‌وکار دیگری که می‌خواهد بهتر دیده شود و بیشتر بفروشد.
+            </p>
+          </motion.div>
 
           <motion.a
             href="#practice"
@@ -90,7 +98,7 @@ export default function Hero() {
             transition={{ delay: 0.45, duration: 0.5 }}
             whileHover={{ x: -4 }}
           >
-            ببینید چه می‌کنیم
+            خدمات ما را ببینید
             <span aria-hidden>←</span>
           </motion.a>
         </div>
