@@ -15,7 +15,7 @@ export default function Contact() {
     const business = String(data.get('business') || '').trim()
     const note = String(data.get('note') || '').trim()
 
-    const subject = encodeURIComponent(`گفتگو با ریوت — ${business || 'کسب‌وکار'}`)
+    const subject = encodeURIComponent(`گفتگو با مارکتینگ بند — ${business || 'کسب‌وکار'}`)
     const body = encodeURIComponent(
       [`نام: ${name}`, `ایمیل: ${email}`, `کسب‌وکار: ${business}`, '', note].join('\n'),
     )

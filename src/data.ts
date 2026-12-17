@@ -1,7 +1,8 @@
 export const brand = {
-  name: 'ریوت',
+  name: 'مارکتینگ بند',
+  shortName: 'بند',
   tagline: 'برای کسب‌وکارتان تیم مارکتینگ می‌سازیم؛ هم حضوری، هم دیجیتال.',
-  email: 'hello@rivet.studio',
+  email: 'hello@marketingband.ir',
   location: 'تهران و شهرهای دیگر',
 }
 

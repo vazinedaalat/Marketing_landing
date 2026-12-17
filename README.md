@@ -1,27 +1,20 @@
-# ریوت — لندینگ مارکتینگ چندحوزه‌ای
+# مارکتینگ بند
 
-سایت تک‌صفحه‌ای React + TypeScript + Tailwind برای جمعی مارکتینگ که در دسته‌های مختلف محصول کمپین می‌سازد. رابط کاملاً فارسی و RTL.
+سایت تک‌صفحه‌ای React + TypeScript + Tailwind برای تیم مارکتینگ بند.
+تیم مارکتینگ حضوری و دیجیتال برای همه کسب‌وکارها می‌سازیم. رابط فارسی و RTL.
 
 ## استک
 
 - Vite + React 19 + TypeScript
-- Tailwind CSS v4
-- فونت Vazirmatn
+- Tailwind CSS v4 + Vazirmatn
 - Motion + GSAP
-- انیمیشن‌های React Bits
+- React Bits (GooeyNav، RotatingText، …)
 
-## توسعه محلی
+## توسعه
 
 ```bash
 npm install
 npm run dev
-```
-
-## بیلد
-
-```bash
-npm run build
-npm run preview
 ```
 
 ## داکر (پورت 3847)
@@ -30,10 +23,4 @@ npm run preview
 docker compose up --build -d
 ```
 
-باز کنید: [http://localhost:3847](http://localhost:3847)
-
-توقف:
-
-```bash
-docker compose down
-```
+باز کنید: http://localhost:3847

@@ -10,7 +10,7 @@ export default function Footer() {
             <span className="mr-1.5 inline-block h-1.5 w-1.5 translate-y-[-0.3em] bg-signal" aria-hidden />
           </p>
           <p className="mt-1 text-sm text-muted">
-            © {new Date().getFullYear()} ریوت · تیم مارکتینگ حضوری و دیجیتال برای کسب‌وکارها
+            © {new Date().getFullYear()} مارکتینگ بند · تیم مارکتینگ حضوری و دیجیتال برای کسب‌وکارها
           </p>
         </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-ink/80" aria-label="پاورقی">

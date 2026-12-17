@@ -34,13 +34,13 @@ export default function Hero() {
       <Noise opacity={0.14} size={200} blendMode="overlay" className="z-[1]" />
 
       <p
-        className="pointer-events-none absolute bottom-[-4%] left-[-2%] z-[1] select-none font-display text-[clamp(7rem,24vw,18rem)] font-extrabold leading-none text-paper/[0.045]"
+        className="pointer-events-none absolute bottom-[-2%] left-[-4%] z-[1] select-none font-display text-[clamp(4.5rem,16vw,12rem)] font-extrabold leading-none text-paper/[0.045]"
         aria-hidden
       >
-        ریوت
+        {brand.shortName}
       </p>
 
-      <div className="section-pad relative z-[2] flex min-h-[100svh] flex-col justify-center pb-14 pt-28 md:justify-end md:pb-20 md:pt-32">
+      <div className="section-pad relative z-[2] flex min-h-[100svh] flex-col justify-center pb-14 pt-32 md:justify-end md:pb-20 md:pt-36">
         <motion.p
           className="mb-5 max-w-xl font-display text-sm font-medium text-mist/65 md:mb-6"
           initial={{ opacity: 0, y: 12 }}
@@ -52,7 +52,7 @@ export default function Hero() {
 
         <motion.h1
           id="hero-heading"
-          className="w-full max-w-none font-display text-[clamp(4.8rem,16vw,10rem)] font-extrabold leading-[1.05]"
+          className="w-full max-w-[12ch] font-display text-[clamp(2.8rem,8vw,5.8rem)] font-extrabold leading-[1.15]"
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.18, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
