@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import AnimatedContent from './react-bits/AnimatedContent'
-import Magnet from './react-bits/Magnet'
+import { motion } from 'motion/react'
 import { brand } from '../data'
 
 export default function Contact() {
@@ -12,12 +12,12 @@ export default function Contact() {
     const data = new FormData(form)
     const name = String(data.get('name') || '').trim()
     const email = String(data.get('email') || '').trim()
-    const product = String(data.get('product') || '').trim()
+    const business = String(data.get('business') || '').trim()
     const note = String(data.get('note') || '').trim()
 
-    const subject = encodeURIComponent(`بریف ریوت — ${product || 'محصول جدید'}`)
+    const subject = encodeURIComponent(`گفتگو با مارکتینگ بند — ${business || 'کسب‌وکار'}`)
     const body = encodeURIComponent(
-      [`نام: ${name}`, `ایمیل: ${email}`, `محصول: ${product}`, '', note].join('\n'),
+      [`نام: ${name}`, `ایمیل: ${email}`, `کسب‌وکار: ${business}`, '', note].join('\n'),
     )
     window.location.href = `mailto:${brand.email}?subject=${subject}&body=${body}`
     setSent(true)
@@ -35,15 +35,15 @@ export default function Contact() {
       />
       <div className="section-pad relative grid gap-14 py-24 md:grid-cols-2 md:gap-20 md:py-32">
         <AnimatedContent distance={36} duration={0.75} blur={4}>
-          <p className="mb-3 text-sm font-semibold text-paper/55">تماس</p>
+          <p className="mb-3 text-sm font-semibold text-paper/55">حرف بزنیم</p>
           <h2
             id="contact-heading"
-            className="max-w-[14ch] font-display text-[clamp(2.2rem,5vw,3.8rem)] font-bold leading-[1.25]"
+            className="max-w-[16ch] font-display text-[clamp(2.2rem,5vw,3.6rem)] font-bold leading-[1.35]"
           >
-            محصول را بیاورید. قفل را ما می‌گذاریم.
+            بگویید کسب‌وکارتان چیست تا بگوییم تیمش چطور باید باشد.
           </h2>
-          <p className="mt-6 max-w-md text-base leading-[1.9] text-paper/75 md:text-lg">
-            بگویید چه می‌فروشید و کجا باید حرکت کند. جواب ما نقشهٔ تنش اول است — نه یک فایل کلی قابلیت‌ها.
+          <p className="mt-6 max-w-md text-base leading-[1.95] text-paper/75 md:text-lg">
+            یک پیام کوتاه کافی است؛ لازم نیست فایل طولانی بفرستید. بعد با هم می‌نشینیم و می‌بینیم به تیم حضوری نیاز دارید، تیم دیجیتال، یا هر دو.
           </p>
           <div className="mt-10 space-y-2 text-sm text-paper/65">
             <p>
@@ -62,7 +62,7 @@ export default function Contact() {
             noValidate
           >
             <label className="grid gap-2 text-sm">
-              <span className="font-medium text-paper/75">نام</span>
+              <span className="font-medium text-paper/75">نام شما</span>
               <input
                 name="name"
                 required
@@ -71,7 +71,7 @@ export default function Contact() {
               />
             </label>
             <label className="grid gap-2 text-sm">
-              <span className="font-medium text-paper/75">ایمیل کاری</span>
+              <span className="font-medium text-paper/75">ایمیل</span>
               <input
                 name="email"
                 type="email"
@@ -82,36 +82,37 @@ export default function Contact() {
               />
             </label>
             <label className="grid gap-2 text-sm">
-              <span className="font-medium text-paper/75">محصول / دسته</span>
+              <span className="font-medium text-paper/75">کسب‌وکارتان چیست؟</span>
               <input
-                name="product"
+                name="business"
                 required
-                placeholder="مثلاً نوشیدنی سرد، نرم‌افزار صورتحساب سازمانی"
+                placeholder="مثلاً کافه، کلینیک، کارخانه، فروشگاه آنلاین"
                 className="border border-paper/20 bg-transparent px-3 py-3 text-paper outline-none transition placeholder:text-paper/35 focus:border-signal"
               />
             </label>
             <label className="grid gap-2 text-sm">
-              <span className="font-medium text-paper/75">چه چیزی باید حرکت کند؟</span>
+              <span className="font-medium text-paper/75">الان بیشتر کجا گیر کرده‌اید؟</span>
               <textarea
                 name="note"
                 required
                 rows={4}
-                className="resize-y border border-paper/20 bg-transparent px-3 py-3 text-paper outline-none transition focus:border-signal"
+                placeholder="فروش حضوری، تبلیغات آنلاین، نداشتن تیم ثابت، یا هر چیزی که ذهنتان را مشغول کرده"
+                className="resize-y border border-paper/20 bg-transparent px-3 py-3 text-paper outline-none transition placeholder:text-paper/35 focus:border-signal"
               />
             </label>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
-              <Magnet padding={24} magnetStrength={2} maxOffset={12}>
-                <button
-                  type="submit"
-                  className="inline-flex items-center bg-signal px-5 py-3 text-sm font-semibold text-paper transition-colors hover:bg-signal-deep"
-                >
-                  ارسال بریف
-                </button>
-              </Magnet>
+              <motion.button
+                type="submit"
+                className="inline-flex items-center bg-signal px-5 py-3 text-sm font-semibold text-paper"
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+              >
+                ارسال پیام
+              </motion.button>
               {sent ? (
                 <p className="text-sm text-paper/70" role="status">
-                  در حال باز کردن ایمیل…
+                  ایمیل در حال باز شدن است…
                 </p>
               ) : null}
             </div>
