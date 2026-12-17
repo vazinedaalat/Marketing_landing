@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
 
   --color-ink: #12141a;
   --color-ink-soft: #1c2029;
@@ -44,6 +44,12 @@
     max-width: 100%;
     display: block;
   }
+
+  input,
+  textarea,
+  button {
+    font-family: inherit;
+  }
 }
 
 @layer utilities {
@@ -57,17 +63,24 @@
 
   .hero-grid {
     background-image:
-      linear-gradient(to right, color-mix(in srgb, var(--color-mist) 10%, transparent) 1px, transparent 1px),
+      linear-gradient(to left, color-mix(in srgb, var(--color-mist) 10%, transparent) 1px, transparent 1px),
       linear-gradient(to bottom, color-mix(in srgb, var(--color-mist) 10%, transparent) 1px, transparent 1px);
     background-size: 56px 56px;
-    mask-image: radial-gradient(ellipse 70% 60% at 78% 35%, black 10%, transparent 68%);
+    mask-image: radial-gradient(ellipse 70% 60% at 22% 35%, black 10%, transparent 68%);
   }
 
   .slant-band {
-    clip-path: polygon(0 8%, 100% 0, 100% 92%, 0 100%);
+    clip-path: polygon(0 0, 100% 8%, 100% 100%, 0 92%);
   }
 
   .section-pad {
     padding-inline: clamp(1.25rem, 4vw, 4.5rem);
+  }
+
+  .eyebrow {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--color-muted);
   }
 }

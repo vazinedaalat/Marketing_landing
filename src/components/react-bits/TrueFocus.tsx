@@ -173,7 +173,7 @@ const TrueFocus: FC<TrueFocusProps> = ({
             ref={el => {
               wordRefs.current[index] = el;
             }}
-            className="relative cursor-pointer select-none font-display text-[clamp(1.35rem,3.2vw,2.35rem)] font-semibold tracking-[-0.03em] outline-none"
+            className="relative cursor-pointer select-none font-display text-[clamp(1.25rem,3vw,2.1rem)] font-bold outline-none"
             style={{
               filter: `blur(${isActive ? 0 : blurAmount}px)`,
               opacity: isActive ? 1 : unfocusedOpacity,

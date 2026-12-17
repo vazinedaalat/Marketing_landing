@@ -15,9 +15,9 @@ export default function Contact() {
     const product = String(data.get('product') || '').trim()
     const note = String(data.get('note') || '').trim()
 
-    const subject = encodeURIComponent(`Rivet brief — ${product || 'new product'}`)
+    const subject = encodeURIComponent(`بریف ریوت — ${product || 'محصول جدید'}`)
     const body = encodeURIComponent(
-      [`Name: ${name}`, `Email: ${email}`, `Product: ${product}`, '', note].join('\n'),
+      [`نام: ${name}`, `ایمیل: ${email}`, `محصول: ${product}`, '', note].join('\n'),
     )
     window.location.href = `mailto:${brand.email}?subject=${subject}&body=${body}`
     setSent(true)
@@ -26,21 +26,24 @@ export default function Contact() {
   return (
     <section id="contact" className="relative overflow-hidden bg-ink text-paper" aria-labelledby="contact-heading">
       <div
-        className="absolute inset-y-0 left-0 w-full md:w-[52%]"
+        className="absolute inset-y-0 right-0 w-full md:w-[52%]"
         style={{
           background:
-            'linear-gradient(160deg, color-mix(in srgb, var(--color-signal) 55%, #12141a) 0%, #12141a 58%)',
+            'linear-gradient(200deg, color-mix(in srgb, var(--color-signal) 55%, #12141a) 0%, #12141a 58%)',
         }}
         aria-hidden
       />
       <div className="section-pad relative grid gap-14 py-24 md:grid-cols-2 md:gap-20 md:py-32">
         <AnimatedContent distance={36} duration={0.75} blur={4}>
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-paper/55">Contact</p>
-          <h2 id="contact-heading" className="max-w-[12ch] font-display text-[clamp(2.4rem,5.5vw,4.2rem)] font-semibold leading-[1.02] tracking-[-0.045em]">
-            Bring the product. We&apos;ll bring the hold.
+          <p className="mb-3 text-sm font-semibold text-paper/55">تماس</p>
+          <h2
+            id="contact-heading"
+            className="max-w-[14ch] font-display text-[clamp(2.2rem,5vw,3.8rem)] font-bold leading-[1.25]"
+          >
+            محصول را بیاورید. قفل را ما می‌گذاریم.
           </h2>
-          <p className="mt-6 max-w-md text-base leading-relaxed text-paper/75 md:text-lg">
-            Tell us what you sell and where it needs to move. We reply with a first tension map—not a generic capabilities PDF.
+          <p className="mt-6 max-w-md text-base leading-[1.9] text-paper/75 md:text-lg">
+            بگویید چه می‌فروشید و کجا باید حرکت کند. جواب ما نقشهٔ تنش اول است — نه یک فایل کلی قابلیت‌ها.
           </p>
           <div className="mt-10 space-y-2 text-sm text-paper/65">
             <p>
@@ -59,7 +62,7 @@ export default function Contact() {
             noValidate
           >
             <label className="grid gap-2 text-sm">
-              <span className="font-medium tracking-wide text-paper/75">Name</span>
+              <span className="font-medium text-paper/75">نام</span>
               <input
                 name="name"
                 required
@@ -68,26 +71,27 @@ export default function Contact() {
               />
             </label>
             <label className="grid gap-2 text-sm">
-              <span className="font-medium tracking-wide text-paper/75">Work email</span>
+              <span className="font-medium text-paper/75">ایمیل کاری</span>
               <input
                 name="email"
                 type="email"
                 required
                 autoComplete="email"
-                className="border border-paper/20 bg-transparent px-3 py-3 text-paper outline-none transition focus:border-signal"
+                dir="ltr"
+                className="border border-paper/20 bg-transparent px-3 py-3 text-left text-paper outline-none transition focus:border-signal"
               />
             </label>
             <label className="grid gap-2 text-sm">
-              <span className="font-medium tracking-wide text-paper/75">Product / category</span>
+              <span className="font-medium text-paper/75">محصول / دسته</span>
               <input
                 name="product"
                 required
-                placeholder="e.g. cold brew RTD, B2B billing SaaS"
+                placeholder="مثلاً نوشیدنی سرد، نرم‌افزار صورتحساب سازمانی"
                 className="border border-paper/20 bg-transparent px-3 py-3 text-paper outline-none transition placeholder:text-paper/35 focus:border-signal"
               />
             </label>
             <label className="grid gap-2 text-sm">
-              <span className="font-medium tracking-wide text-paper/75">What needs to move?</span>
+              <span className="font-medium text-paper/75">چه چیزی باید حرکت کند؟</span>
               <textarea
                 name="note"
                 required
@@ -100,14 +104,14 @@ export default function Contact() {
               <Magnet padding={24} magnetStrength={2} maxOffset={12}>
                 <button
                   type="submit"
-                  className="inline-flex items-center bg-signal px-5 py-3 text-sm font-semibold tracking-wide text-paper transition-colors hover:bg-signal-deep"
+                  className="inline-flex items-center bg-signal px-5 py-3 text-sm font-semibold text-paper transition-colors hover:bg-signal-deep"
                 >
-                  Send the brief
+                  ارسال بریف
                 </button>
               </Magnet>
               {sent ? (
                 <p className="text-sm text-paper/70" role="status">
-                  Opening your mail client…
+                  در حال باز کردن ایمیل…
                 </p>
               ) : null}
             </div>

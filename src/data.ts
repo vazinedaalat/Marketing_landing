@@ -1,99 +1,101 @@
 export const brand = {
-  name: 'RIVET',
-  tagline: 'Marketing that locks onto any product.',
+  name: 'ریوت',
+  tagline: 'بازاریابی که به هر محصولی قفل می‌شود.',
   email: 'hello@rivet.studio',
-  location: 'Remote-first · Tehran · Berlin · Dubai',
+  location: 'دورکار · تهران · برلین · دبی',
 }
 
 export const navLinks = [
-  { label: 'Practice', href: '#practice' },
-  { label: 'Method', href: '#method' },
-  { label: 'Work', href: '#work' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'حوزه‌ها', href: '#practice' },
+  { label: 'روش', href: '#method' },
+  { label: 'نمونه کار', href: '#work' },
+  { label: 'تماس', href: '#contact' },
 ] as const
 
 export const rotatingCategories = [
-  'CPG launches',
-  'SaaS demand',
-  'Fashion drops',
-  'Food brands',
-  'Fintech trust',
-  'Health clarity',
-  'Culture events',
-  'Local retail',
+  'راه‌اندازی کالا',
+  'تقاضای نرم‌افزار',
+  'دراپ فشن',
+  'برندهای غذایی',
+  'اعتماد فین‌تک',
+  'وضوح سلامت',
+  'رویداد فرهنگی',
+  'خرده‌فروشی محلی',
 ]
 
 export const marqueeLines = [
-  'PRODUCT · BRAND · GROWTH · RETENTION · LAUNCH · CULTURE · PERFORMANCE ·',
-  'ANY CATEGORY · ANY CHANNEL · ONE CREATIVE SYSTEM ·',
+  'محصول · برند · رشد · نگهداشت · لانچ · فرهنگ · پرفورمنس ·',
+  'هر دسته · هر کانال · یک سیستم خلاق ·',
 ]
 
 export const practices = [
   {
-    index: '01',
-    title: 'Category entry',
-    copy: 'We map the white space, name the tension, and write the first story a buyer will actually remember.',
+    index: '۰۱',
+    title: 'ورود به دسته',
+    copy: 'فضای خالی بازار را پیدا می‌کنیم، تنش اصلی را نام می‌گذاریم و اولین داستانی را می‌نویسیم که خریدار واقعاً به خاطر می‌سپارد.',
   },
   {
-    index: '02',
-    title: 'Launch systems',
-    copy: 'From teaser to post-purchase, every asset shares one spine so the campaign still looks intentional on day forty.',
+    index: '۰۲',
+    title: 'سیستم لانچ',
+    copy: 'از تیزر تا بعد از خرید، همهٔ دارایی‌ها یک ستون مشترک دارند تا کمپین در روز چهلم هم هنوز منسجم به نظر برسد.',
   },
   {
-    index: '03',
-    title: 'Always-on growth',
-    copy: 'Creative testing, paid media, and lifecycle notes that speak the same dialect as the brand film.',
+    index: '۰۳',
+    title: 'رشد مداوم',
+    copy: 'تست خلاق، مدیا پید و پیام‌های لایف‌سایکل که همان زبان فیلم برند را حرف می‌زنند.',
   },
   {
-    index: '04',
-    title: 'Retail & field',
-    copy: 'Shelf stories, pop-ups, partner kits, and street media that still feel like the same company online.',
+    index: '۰۴',
+    title: 'خرده‌فروشی و میدان',
+    copy: 'داستان قفسه، پاپ‌آپ، کیت پارتنر و رسانه‌ی خیابانی که هنوز حس همان شرکت آنلاین را می‌دهد.',
   },
 ]
 
 export const methods = [
   {
-    step: '01',
-    title: 'Brief like operators',
-    body: 'We start with the product constraint, the buyer, and the number that must move—not a moodboard first.',
+    step: '۰۱',
+    title: 'بریف مثل اپراتور',
+    body: 'از محدودیت محصول، خریدار و عددی که باید جابه‌جا شود شروع می‌کنیم؛ نه از مودبورد.',
   },
   {
-    step: '02',
-    title: 'One creative spine',
-    body: 'A single verbal and visual system that stretches across ads, social, email, retail, and PR without diluting.',
+    step: '۰۲',
+    title: 'یک ستون خلاق',
+    body: 'یک سیستم کلامی و بصری که روی تبلیغ، سوشال، ایمیل، خرده‌فروشی و روابط‌عمومی کش می‌آید بدون آبکی شدن.',
   },
   {
-    step: '03',
-    title: 'Ship, measure, reforge',
-    body: 'Weekly creative loops. Kill what underperforms. Scale the cut that earns attention without sounding desperate.',
+    step: '۰۳',
+    title: 'شپ، سنجش، بازسازی',
+    body: 'حلقه‌های هفتگی خلاق. آنچه ضعیف است حذف می‌شود. آنچه توجه می‌گیرد بدون التماس، اسکیل می‌شود.',
   },
 ]
 
 export const workItems = [
   {
-    client: 'Northglass Water',
-    category: 'Beverage',
-    outcome: 'Repositioned a commodity SKU into a ritual brand across GCC retail.',
+    client: 'نورت‌گلس واتر',
+    category: 'نوشیدنی',
+    outcome: 'یک کالای روزمره را در خرده‌فروشی خلیج به برند آیین روزمره تبدیل کردیم.',
   },
   {
-    client: 'Ledgerly',
-    category: 'Fintech',
-    outcome: 'Cut CAC 31% while making compliance copy feel human for first-time founders.',
+    client: 'لجرلی',
+    category: 'فین‌تک',
+    outcome: 'هزینه جذب را ۳۱٪ پایین آوردیم و کپی انطباق را برای بنیان‌گذاران تازه‌کار انسانی کردیم.',
   },
   {
-    client: 'Threadform',
-    category: 'Fashion',
-    outcome: 'Built a drop calendar and creator kit that sold out three capsules without discounting.',
+    client: 'تردفرم',
+    category: 'فشن',
+    outcome: 'تقویم دراپ و کیت کریتور ساختیم که سه کپسول را بدون تخفیف تمام کرد.',
   },
   {
-    client: 'Kinetic Clinic',
-    category: 'Health',
-    outcome: 'Turned clinical trust into patient-facing campaigns across city out-of-home.',
+    client: 'کلینیک کینتیک',
+    category: 'سلامت',
+    outcome: 'اعتماد کلینیکی را به کمپین‌های بیمارمحور در اوت‌آو‌هوم شهری تبدیل کردیم.',
   },
 ]
 
 export const proof = [
-  { value: 48, suffix: '+', label: 'Categories shipped' },
-  { value: 12, suffix: '', label: 'Markets live' },
-  { value: 9, suffix: 'yr', label: 'Collective tenure' },
+  { value: 48, suffix: '+', label: 'دستهٔ محصول تحویل‌شده' },
+  { value: 12, suffix: '', label: 'بازار فعال' },
+  { value: 9, suffix: ' سال', label: 'سابقهٔ جمعی' },
 ]
+
+export const focusCategories = 'زیبایی غذا نرم‌افزار خرده‌فروشی سلامت مالی فرهنگ محلی'

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="10" fill="#12141a"/>
-  <path d="M18 42V22h8.2c6.4 0 10.4 3.2 10.4 9.2S32.6 40.4 26.2 40.4H24v1.6H18zm6-7.4h2c3.1 0 4.8-1.5 4.8-4.2s-1.7-4.2-4.8-4.2H24v8.4z" fill="#f3f5f7"/>
-  <circle cx="46" cy="22" r="6" fill="#e23a1a"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="28" font-weight="800" fill="#f3f5f7">ر</text>
+  <circle cx="48" cy="18" r="5" fill="#e23a1a"/>
 </svg>

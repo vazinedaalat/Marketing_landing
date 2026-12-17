@@ -1,37 +1,38 @@
-# Rivet — multi-vertical marketing landing
+# ریوت — لندینگ مارکتینگ چندحوزه‌ای
 
-Single-page React + TypeScript + Tailwind site for a marketing collective that ships campaigns across categories (CPG, SaaS, fashion, health, fintech, and more).
+سایت تک‌صفحه‌ای React + TypeScript + Tailwind برای جمعی مارکتینگ که در دسته‌های مختلف محصول کمپین می‌سازد. رابط کاملاً فارسی و RTL.
 
-## Stack
+## استک
 
 - Vite + React 19 + TypeScript
 - Tailwind CSS v4
+- فونت Vazirmatn
 - Motion + GSAP
-- React Bits animations (`BlurText`, `RotatingText`, `ScrollVelocity`, `Magnet`, `ClickSpark`, `AnimatedContent`, `TrueFocus`, `CountUp`, `Noise`)
+- انیمیشن‌های React Bits
 
-## Local development
+## توسعه محلی
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Production build
+## بیلد
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Docker (port 3847)
+## داکر (پورت 3847)
 
 ```bash
 docker compose up --build -d
 ```
 
-Open [http://localhost:3847](http://localhost:3847).
+باز کنید: [http://localhost:3847](http://localhost:3847)
 
-Stop:
+توقف:
 
 ```bash
 docker compose down
