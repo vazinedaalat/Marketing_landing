@@ -1,0 +1,11 @@
+node_modules
+dist
+.git
+.gitignore
+*.md
+.cursor
+.vscode
+coverage
+.env*
+npm-debug.log*
+jsrepo.config.ts
