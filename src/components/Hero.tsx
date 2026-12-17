@@ -52,7 +52,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1, duration: 0.5 }}
         >
-          تیم مارکتینگ حضوری و دیجیتال
+          ساخت تیم فروش و تبلیغات
         </motion.p>
 
         <motion.h1
