@@ -16,12 +16,12 @@ export default function Method() {
 
       <div className="section-pad relative py-24 md:py-32">
         <AnimatedContent distance={36} duration={0.75} blur={5}>
-          <p className="mb-3 text-sm font-semibold text-paper/55">روش</p>
+          <p className="mb-3 text-sm font-semibold text-paper/55">روش کار</p>
           <h2
             id="method-heading"
-            className="max-w-[18ch] font-display text-[clamp(2rem,4.5vw,3.4rem)] font-bold leading-[1.3]"
+            className="max-w-[20ch] font-display text-[clamp(2rem,4.5vw,3.4rem)] font-bold leading-[1.4]"
           >
-            مثل تیم محصول می‌سازیم؛ نه مثل پاورپوینت.
+            ساده جلو می‌رویم؛ قاطی‌بازی نداریم.
           </h2>
         </AnimatedContent>
 
@@ -33,7 +33,7 @@ export default function Method() {
                   <span className="font-display text-sm font-semibold text-signal">{item.step}</span>
                   <div>
                     <h3 className="font-display text-xl font-bold md:text-2xl">{item.title}</h3>
-                    <p className="mt-3 max-w-xl text-base leading-[1.9] text-paper/75">{item.body}</p>
+                    <p className="mt-3 max-w-xl text-base leading-[1.95] text-paper/75">{item.body}</p>
                   </div>
                 </li>
               </AnimatedContent>
@@ -42,8 +42,8 @@ export default function Method() {
 
           <AnimatedContent distance={40} duration={0.8} delay={0.15} className="self-stretch">
             <div className="flex h-full flex-col justify-between gap-10 border border-paper/15 bg-ink/25 p-7 md:p-9">
-              <p className="max-w-[24ch] font-display text-2xl font-semibold leading-[1.45] md:text-[1.75rem]">
-                اثبات در کار تحویلی است؛ نه در ادعاهای کلی رشد.
+              <p className="max-w-[26ch] font-display text-2xl font-semibold leading-[1.55] md:text-[1.75rem]">
+                معیار ما این است که تیم شما واقعاً کار کند؛ نه اینکه فقط اسلاید قشنگ باشد.
               </p>
               <dl className="grid gap-8">
                 {proof.map((item) => (

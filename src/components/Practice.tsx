@@ -7,16 +7,16 @@ export default function Practice() {
     <section id="practice" className="section-pad relative bg-paper py-24 md:py-32" aria-labelledby="practice-heading">
       <div className="mb-14 grid gap-8 md:mb-20 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.2fr)] md:items-end md:gap-16">
         <AnimatedContent distance={40} duration={0.8} blur={6}>
-          <p className="eyebrow mb-3">حوزه‌ها</p>
-          <h2 id="practice-heading" className="font-display text-[clamp(2rem,4.5vw,3.6rem)] font-bold leading-[1.25] text-ink">
-            یک میز. دسته‌های زیاد
+          <p className="eyebrow mb-3">چی کار می‌کنیم</p>
+          <h2 id="practice-heading" className="font-display text-[clamp(2rem,4.5vw,3.6rem)] font-bold leading-[1.35] text-ink">
+            تیم مارکتینگ می‌سازیم؛ نه فقط کمپین
             <span className="text-signal">.</span>
           </h2>
         </AnimatedContent>
 
         <AnimatedContent distance={30} duration={0.8} delay={0.1} blur={4}>
-          <p className="max-w-xl text-lg leading-[1.9] text-muted md:justify-self-start">
-            فروشگاه تک‌حوزه‌ای نیستیم که وانمود کند هر بریف یکی است. ریوت روی محصولات مختلف مسلط می‌ماند چون صنعتگری ثابت است: تنش روشن، پیشنهاد تیز، شپ بی‌وقفه.
+          <p className="max-w-xl text-lg leading-[1.95] text-muted md:justify-self-start">
+            کار ما این است که برای کسب‌وکار شما آدم‌های درست را کنار هم بگذاریم: کسانی که در محل کار می‌کنند و کسانی که در فضای دیجیتال. بعد این دو را طوری هماهنگ می‌کنیم که مشتری یک صدای واحد بشنود.
           </p>
         </AnimatedContent>
       </div>
@@ -40,7 +40,7 @@ export default function Practice() {
             <article className="grid gap-4 border-b border-line py-8 md:grid-cols-[4.5rem_minmax(0,0.9fr)_minmax(0,1.3fr)] md:items-baseline md:gap-10 md:py-10">
               <span className="font-display text-sm font-semibold text-signal">{item.index}</span>
               <h3 className="font-display text-2xl font-bold text-ink md:text-[1.7rem]">{item.title}</h3>
-              <p className="max-w-xl text-base leading-[1.9] text-muted md:text-[1.05rem]">{item.copy}</p>
+              <p className="max-w-xl text-base leading-[1.95] text-muted md:text-[1.05rem]">{item.copy}</p>
             </article>
           </AnimatedContent>
         ))}
